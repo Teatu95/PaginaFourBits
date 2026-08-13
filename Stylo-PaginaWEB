@@ -1,0 +1,142 @@
+.container {
+    text-align: center;
+    color: aliceblue;
+}
+
+/*Estilo Body*/
+body {
+    padding-top: 90px;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.75)),
+        url(imgWEB/fondo1.png);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.titulo-principal {
+    font-size: 4rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: deepskyblue;
+    text-shadow:
+        2px 2px 5px rgba(0,0,0,0.8),
+        0 0 15px rgba(0,191,255,0.5);
+
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.btn btn-info {
+    padding-top: 20px;
+}
+
+.texto-bienvenida{
+    max-width: 950px;
+    margin: 20px auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #f0f0f0;
+    text-align: justify;
+}
+
+.maps {
+    color: deepskyblue;
+    text-align: center;
+}
+
+.btn-mapa {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-mapa:hover {
+    background: #0056b3;
+}
+
+/*formato_formulario*/
+.form-contacto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-contacto label{
+    margin-bottom: 5px;
+}
+
+.form-contacto button{
+    margin-top: 15px;
+}
+
+.container-contact {
+    border: 1px solid;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+    width: 100%;
+    max-width: 550px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.form-contacto button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background: deepskyblue;
+    color: white;
+    font-weight: bold;
+}
+
+/*Tarjetas*/
+.card {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/*Carrusel*/
+
+#carouselServicios{
+    max-width: 600px;
+    margin: auto;
+}
+
+#carouselServicios img{
+    height: 400px;
+    object-fit: contain;
+}
+
+
+@media (max-width: 768px){
+
+    .titulo-principal{
+        font-size: 2rem;
+    }
+
+    .texto-bienvenida{
+        font-size: 0.8rem;
+    }
+}

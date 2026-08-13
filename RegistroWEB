@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro</title>
+    <link rel="stylesheet" href="estiloregistro.css" />
+  </head>
+  <body class="body-registro">
+    <div class="registro-container">
+      <div class="registro-card">
+        <div class="logo-title">
+          <i class="bi bi-person-plus-fill icon"></i>
+          <h1>Crea tu Cuenta</h1>
+          <span>Talleres Globales de Servicio</span>
+        </div>
+
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" class="form-control" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Correo</label>
+            <input type="email" class="form-control" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Contraseña</label>
+            <input type="password" class="form-control" />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Confirmar Contraseña</label>
+            <input type="password" class="form-control" />
+          </div>
+
+          <button class="btn btn-primary btn-registro">Registrarse</button>
+        </form>
+
+        <div class="footer-text">
+          ¿Ya tienes cuenta?
+          <a href="../login/login.html">Iniciar sesión</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
